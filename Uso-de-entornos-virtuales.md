@@ -1,4 +1,4 @@
-# Uso de entornos virtuales
+## Entorno
 
 Un "Entorno" en Python es el contexto en el que se ejecuta un programa de Python que consta de un intérprete y una cantidad de paquetes instalados.
 
