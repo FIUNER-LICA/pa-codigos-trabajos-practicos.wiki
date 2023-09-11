@@ -1,5 +1,6 @@
 ![](https://coverage.readthedocs.io/en/7.3.1/_static/sleepy-snake-circle-150.png)
 # [Coverage.py](https://coverage.readthedocs.io/en/7.3.1/index.html)
+El módulo `coverage` de Python es una herramienta que se utiliza para medir la cobertura de código de nuestros programas. 
 
 ## Instalación
 
@@ -7,7 +8,7 @@
 
 ## Uso
 
-El módulo `coverage` de Python es una herramienta que se utiliza para medir la cobertura de código de nuestros programas. Para utilizarlo, se deben ejecutar (en la raiz del proyecto) algunos de los siguientes comandos en consola (puede ser en la terminal de VSCode).
+Para utilizarlo, se deben ejecutar (en la raiz del proyecto) algunos de los siguientes comandos en consola (puede ser en la terminal de VSCode).
 
 1. `coverage run -m unittest discover`
 
