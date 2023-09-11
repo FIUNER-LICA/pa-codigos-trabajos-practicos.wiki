@@ -1,9 +1,11 @@
 ![](https://coverage.readthedocs.io/en/7.3.1/_static/sleepy-snake-circle-150.png)
 # [Coverage.py](https://coverage.readthedocs.io/en/7.3.1/index.html)
 
-### Instalación
+## Instalación
 
 `pip install coverage`
+
+## Uso
 
 El módulo `coverage` de Python es una herramienta que se utiliza para medir la cobertura de código de nuestros programas. Para utilizarlo, se deben ejecutar (en la raiz del proyecto) algunos de los siguientes comandos en consola (puede ser en la terminal de VSCode).
 
