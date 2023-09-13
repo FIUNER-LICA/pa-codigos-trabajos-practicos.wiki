@@ -26,8 +26,7 @@ Incluye la opción adicional --branch, que habilita la cobertura de las ramas de
 
 Se puede ejecutar este comando para omitir los archivos de la carpeta "tests/*" ya que no queremos hacer cobertura de código de nuestras pruebas unitarias.
 
-### ⚠️ 
-Se deben agregar dentro de las carpetas del proyecto un archivo vacío `__init__.py` para que el módulo coverage las reconozca.
+⚠️ Se deben agregar dentro de las carpetas del proyecto un archivo vacío `__init__.py` para que el módulo coverage las reconozca.
 
 En caso de usar un programa en VSCode como 'Coverage Gutters', para generar un archivo XML:
 
